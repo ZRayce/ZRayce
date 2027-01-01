@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Kurumi_Banner.jpg" alt="Kurumi Banner" width="100%" style="border-radius: 15px;" />
+  <img src="Kurumi_Banner.gif" alt="Kurumi Banner" width="100%" style="border-radius: 15px;" />
   <br/>
   <h1>Rayce Fillon</h1>
   <p><strong>BSIT Student | Aspiring Polymath | Future Cyber-Lawyer</strong></p>
